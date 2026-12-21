@@ -1,0 +1,7 @@
+{
+  "name": "claude-snep-theme",
+  "owner": { "name": "fugaiii" },
+  "plugins": [
+    { "name": "snep-night", "source": "./", "description": "A cozy dark theme: a sleepy pixel snow leopard on a branch, with the real Moon across the sky." }
+  ]
+}
