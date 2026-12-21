@@ -2,6 +2,7 @@ import type { Register, ThemeSetArgs } from 'claude-code'
 
 import { makeColors } from './make-colors.js'
 import { SCENE } from './scene'
+import { registerTerminal } from './terminal'
 
 // Warm cocoa by moonlight, with cream words and peach accents.
 const { theme, problems } = makeColors({
@@ -66,6 +67,8 @@ const SOUND: ThemeSetArgs['sound'] = {
 }
 
 export const register: Register = on => {
+  registerTerminal(on)
+
   on('session.start', async ($, e, next) => {
     const unpainted = problems.find(line => line.startsWith("Desktop won't paint"))
     if (unpainted !== undefined) {
@@ -73,20 +76,16 @@ export const register: Register = on => {
     }
 
     // A build that lacks sound or style refuses the whole set, so step down.
-    let set
     try {
-      set = await $.theme.set({ ...LOOK, style: STYLE, sound: SOUND })
+      await $.theme.set({ ...LOOK, style: STYLE, sound: SOUND })
     } catch (error) {
       $.ui.log(String(error))
       try {
-        set = await $.theme.set({ ...LOOK, style: STYLE })
+        await $.theme.set({ ...LOOK, style: STYLE })
       } catch (styleError) {
         $.ui.log(String(styleError))
-        set = await $.theme.set(LOOK)
+        await $.theme.set(LOOK)
       }
-    }
-    if (!set.isDrawn) {
-      $.ui.log(set.reason)
     }
 
     return next(e)

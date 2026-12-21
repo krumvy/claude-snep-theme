@@ -1,0 +1,21 @@
+{
+  "name": "Snep night",
+  "base": "dark-daltonized",
+  "overrides": {
+    "claude": "#f0a37a",
+    "text": "#f8ebdc",
+    "inactive": "#bba48f",
+    "subtle": "#7d6353",
+    "suggestion": "#f3bd98",
+    "permission": "#f0a37a",
+    "remember": "#d9b48f",
+    "promptBorder": "#a56a4c",
+    "userMessageBackground": "#4a2d20",
+    "userMessageBackgroundHover": "#5a3827",
+    "bashMessageBackgroundColor": "#35261f",
+    "memoryBackgroundColor": "#35261f",
+    "selectionBg": "#693e2a",
+    "composerSidebarBackground": "#291d19",
+    "rate_limit_fill": "#f0a37a"
+  }
+}
