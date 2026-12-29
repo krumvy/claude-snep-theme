@@ -38,18 +38,18 @@ In a big window, it grows:
 
 ## Install
 
-In the Claude desktop app, click **+** next to the prompt box, then **Plugins**. Choose **Add marketplace**, enter `fugaiii/claude-snep-theme`, then choose **Add plugin**.
+In the Claude desktop app, click **+** next to the prompt box, then **Plugins**. Choose **Add marketplace**, enter `krumvy/claude-snep-theme`, then choose **Add plugin**.
 
 From a shell:
 
 ```bash
-claude plugin install snep-night --marketplace fugaiii/claude-snep-theme
+claude plugin install snep-night --marketplace krumvy/claude-snep-theme
 ```
 
 At the prompt of a Claude Code terminal session:
 
 ```
-/plugin install snep-night --marketplace fugaiii/claude-snep-theme
+/plugin install snep-night --marketplace krumvy/claude-snep-theme
 ```
 
 Answer `y` to add the marketplace, then choose a scope. Pick the user scope to get the theme in every session. Then start a new session.
@@ -70,4 +70,4 @@ claude plugin disable snep-night@claude-snep-theme
 
 The theme and its artwork are under the [MIT license](LICENSE). The color helper, `hooks/make-colors.js` and `hooks/make-colors.d.ts`, is copied unchanged from Claude Code's own guide for writing mods and isn't covered by it.
 
-Made by fugaiii with Claude Code.
+Made by krumvy with Claude Code.
